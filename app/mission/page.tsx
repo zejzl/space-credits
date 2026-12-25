@@ -4,8 +4,9 @@ import UseCases from '@/components/features/UseCases';
 import { content } from '@/data/content';
 
 export const metadata: Metadata = {
-  title: 'Mission - Space Credits',
+  title: 'Mission',
   description: 'Our mission is to create the first space-ready cryptocurrency for interplanetary commerce on Mars and beyond.',
+  alternates: { canonical: '/mission' },
 };
 
 export default function MissionPage() {

@@ -21,7 +21,7 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  alternates: { canonical: './' },
+  alternates: { canonical: '/' },
   title: {
     default: "Space Credits - Your gains are not affected by gravity",
     template: "%s | Space Credits"

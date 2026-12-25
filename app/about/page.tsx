@@ -6,8 +6,9 @@ import UseCases from '@/components/features/UseCases';
 import { content } from '@/data/content';
 
 export const metadata: Metadata = {
-  title: 'About Space Credits - Interplanetary Cryptocurrency',
+  title: 'About',
   description: 'Learn about Space Credits, the first cryptocurrency designed for Mars and beyond. Built on Solana with a fixed supply of 420,691,337 tokens.',
+  alternates: { canonical: '/about' },
 };
 
 export default function AboutPage() {
