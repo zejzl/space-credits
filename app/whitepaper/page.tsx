@@ -4,8 +4,9 @@ import DetailedTokenomics from '@/components/features/DetailedTokenomics';
 import { content } from '@/data/content';
 
 export const metadata: Metadata = {
-  title: 'Whitepaper - Space Credits',
+  title: 'Whitepaper',
   description: 'Read the complete Space Credits whitepaper. Learn about our tokenomics, technology, and roadmap to Mars.',
+  alternates: { canonical: '/whitepaper' },
 };
 
 export default function WhitepaperPage() {
